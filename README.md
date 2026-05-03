@@ -1,4 +1,4 @@
-# 🤖 AntiGravity — Your Local AI Assistant
+# 🤖 Jarvis — Your Local AI Assistant
 
 > A modular local-first AI assistant that combines voice control, messaging automation, local LLM reasoning, and Google Workspace actions.
 
@@ -66,8 +66,8 @@ WhatsApp Agent  Browser Agent               RAG Agent
 
 ### Step 1 — Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/antigravity.git
-cd antigravity
+git clone https://github.com/pranithvelar/Jarvis.git
+cd Jarvis
 ```
 
 ### Step 2 — Install Ollama & Pull a Model
@@ -274,7 +274,7 @@ python Velar.py
 ## 📁 Project Structure
 
 ```text
-antigravity/
+Jarvis/
 ├── Velar.py
 ├── telegram_bot.py
 ├── Brain/
@@ -343,7 +343,7 @@ antigravity/
 ## Privacy & Data Handling
 
 ### What Data Is Collected?
-All data collection in AntiGravity is **local-first and user-controlled**:
+All data collection in Jarvis is **local-first and user-controlled**:
 
 - **Voice Commands**: Processed locally via STT engine. Not sent to external servers unless explicitly configured.
 - **Active Window Monitoring**: Detects which app/website you're viewing. **Stored locally only in RAM** — not logged to disk or sent anywhere.
